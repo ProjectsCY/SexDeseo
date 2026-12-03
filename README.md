@@ -1,0 +1,3 @@
+# DESEO 4.0
+Sube index.html, style.css, script.js y la carpeta assets completa al directorio raíz del repositorio. GitHub Pages: Settings > Pages > Deploy from a branch > main > / (root).
+La ruleta tiene 30 posiciones numeradas, sin imágenes de posiciones todavía. Los diez avatares están en assets/avatars. Las preferencias explícitas y mutuas son necesarias para elegir turnos; no se infieren de los datos de identidad. La configuración no sensible se guarda localmente durante cinco horas desde el último guardado. Los datos sensibles y las autorizaciones se vuelven a indicar al recuperar una sesión.
